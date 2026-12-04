@@ -1,0 +1,6 @@
+{
+  "name": "Lichess Tournament-to-Study Live Sync",
+  "description": "Automatically fetch finished games from Lichess Arena or Swiss tournaments in real time and import them into a Lichess study with deduplication, rate-limit handling, and 64-chapter limit protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
